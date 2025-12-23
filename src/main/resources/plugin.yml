@@ -1,0 +1,13 @@
+name: HardcoreSurvival
+version: '1.0.0'
+main: com.plugin.hardcoresurvival.HardcoreSurvival
+api-version: '1.21'
+author: YourName
+description: Enhanced mob mechanics for hardcore survival
+website: https://example.com
+
+commands:
+  hardcoresurvival:
+    description: Main plugin command
+    aliases: [hcs]
+    usage: /<command>
